@@ -43,7 +43,11 @@ Chaque classe concrète expose des méthodes CRUD statiques : `ajouter`, `cherch
 GitHub Actions (`.github/workflows/ci.yml`) lance `mvn verify` à chaque push et pull request sur `main`.
 
 ## Répartition du travail
+Projet réalisé seul.
+
 | Membre | Contributions |
 |--------|---------------|
-| À compléter | |
-| À compléter | |
+| chbc37 | Toutes les classes du modèle. Méthodes `obtenirInfos()`, `obtenirRole()`, `reserverVol()`, `affecterVol()`, `planifierVol()` et `verifierDisponibilite()`. **[humain]** |
+| Claude (IA) | Le reste du code : méthodes CRUD, `Registre`, `Statistiques`, `Main`, tests et CI, dans les parties autorisées à l'IA par les sujets. **[ia]** |
+
+Les contributions de l'IA sont détaillées dans `JOURNAL_IA.md`.
