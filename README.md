@@ -50,4 +50,4 @@ GitHub Actions (`.github/workflows/ci.yml`) lance `mvn verify` à chaque push et
 
 **Note sur l'historique des commits**
 
-Les 14 commits du 4 décembre 2026 (de `b321c87` à `6b0e2d6`) ont été réalisés depuis IntelliJ, connecté au compte GitHub `chbc37`. Ils portent toutefois l'adresse `cbosco063@gmail.com` (configuration Git locale), ce qui les rattache au compte `cbosco063-code`. Il s'agit d'une erreur de configuration locale et non d'un autre contributeur. L'adresse Git a été corrigée pour les commits suivants.
+Les 14 commits du 4 décembre 2026 (de `b321c87` à `6b0e2d6`) ont été réalisés depuis IntelliJ, connecté au compte GitHub `chbc37`. Ils portent toutefois l'adresse `cbosco063@gmail.com` (configuration Git locale), ce qui les rattache au compte `cbosco063-code`. Il s'agit d'une erreur de configuration locale et non d'un autre contributeur. L'adresse Git du dépôt local a été corrigée (`chbc63774@eleve.isep.fr`) : les commits réalisés après cette correction seront attribués au bon compte. Les commits existants n'ont pas été réécrits.
